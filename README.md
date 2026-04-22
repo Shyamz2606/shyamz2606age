@@ -22,7 +22,7 @@ It calculates the exact age in **years, months, and days** based on the user’s
 - JavaScript (Vanilla JS)
 
 ## 📷 Preview
-Screenshot_20260422-132530_Chrome.png
+![Age Calculator](screenshot.png)
 ## 💡 How It Works
 1. Enter your Date of Birth
 2. Click on **Calculate**
