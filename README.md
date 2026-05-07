@@ -20,7 +20,8 @@ An Age Calculator built using HTML, CSS, and JavaScript that calculates a user�
 - JavaScript (Vanilla JS)
 
 ## 📷 Preview
-![Age Calculator](screenshot.png)
+<img width="1355" height="676" alt="Screenshot 2026-05-07 185427" src="https://github.com/user-attachments/assets/64dcfe32-58a9-4ace-813b-5ef63272afcf" />
+
 ## 💡 How It Works
 1. Enter your Date of Birth
 2. Click on **Calculate**
